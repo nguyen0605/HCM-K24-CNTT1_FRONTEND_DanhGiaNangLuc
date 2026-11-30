@@ -1,0 +1,7 @@
+# Ảnh chụp đề bài - không nộp kèm
+scenn/
+
+# Dependencies & build
+node_modules/
+dist/
+.DS_Store
