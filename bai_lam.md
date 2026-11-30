@@ -1,12 +1,12 @@
 # BÀI LÀM – ĐÁNH GIÁ NĂNG LỰC FRONTEND (K24)
 
-- **Mã đề:** 02
-- **Họ tên:* Vũ Đăng Nguyên*
-- **Lớp:*K24-HCM*
-- **Link repository:*https://github.com/nguyen0605/HCM-K24-CNTT1_FRONTEND_DanhGiaNangLuc.git*
-- **Hệ điều hành (Windows/macOS):**
-- **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):*c24f21d9b98a4b69304bafdb729529e86344f2b0*
-- **Phiên bản Node.js (gõ `node -v`):**
+- **Mã đề:**02 
+- **Họ tên:** Vũ Đăng Nguyên
+- **Lớp:**K24-HCM-CNTT1
+- **Link repository:**https://github.com/nguyen0605/HCM-K24-CNTT1_FRONTEND_DanhGiaNangLuc.git
+- **Hệ điều hành (Windows/macOS):**Window
+- **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):**fc4584022e302a961565d34b764a78649027ba86
+- **Phiên bản Node.js (gõ `node -v`):**v24.14.1
 
 ## 4.1. Giao diện danh sách sản phẩm
 
